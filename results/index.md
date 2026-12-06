@@ -4,15 +4,17 @@ next: false
 ---
 # Results
 
-The Bebras competition - edition 2025 - took place from **Monday, November 10** to **Friday, November 21, 2025**, for the fourteenth time in Belgium. 
+The Bebras competition - edition 2026 - took place from **Monday, November 9** to **Friday, November 20, 2026**, for the fifteenth time in Belgium. 
 The competition was organized [online](https://bebras.ugent.be/) only.
-**±6400 students** participated.
+**±6800 students** participated.
 
 
 Below you will find the top 15 participants in each age category.
 
 ## Ewok (Primary school 5th/6th year)
 
+Congratulations to **Alisa Kubareva** and **Max Boone**, who both achieved a perfect score of 168!
+
 <table class="table">
     <thead>
         <tr>
@@ -23,87 +25,90 @@ Below you will find the top 15 participants in each age category.
         </tr>
     </thead>
     <tbody>
-    <tr >
+    <tr>
         <td>1</td>
-        <td>Robin Sals</td>
+        <td>Alisa Kubareva</td>
         <td>SPRING-STOF (Leuven)</td>
-        <td>152</td>
-    </tr><tr >
-        <td>2</td>
-        <td>Noor Legein</td>
-        <td>Vrije Basisschool - Onze-Lieve-Vrouwecollege Mariakerke-Lijsterbeslaan (Oostende)</td>
-        <td>132</td>
-    </tr><tr >
+        <td>168</td>
+    </tr><tr>
+        <td></td>
+        <td>Max Boone</td>
+        <td>SPRING-STOF (Leuven)</td>
+        <td>168</td>
+    </tr><tr>
         <td>3</td>
+        <td>Auguste Catteau</td>
+        <td>Vrije basisschool 't Nieuwland (Tielt)</td>
+        <td>160</td>
+    </tr><tr>
+        <td></td>
+        <td>Lukas Himpens</td>
+        <td>SPRING-STOF (Leuven)</td>
+        <td>160</td>
+    </tr><tr>
+        <td>5</td>
         <td>Linus Spincemaille</td>
         <td>SPRING-STOF (Leuven)</td>
-        <td>128</td>
-    </tr><tr >
-        <td>4</td>
-        <td>Charlie Impens</td>
-        <td>Gemeentelijke basisschool (De Pinte)</td>
-        <td>127</td>
-    </tr><tr >
-        <td></td>
-        <td>Jerome De Jonghe</td>
-        <td>Gemeentelijke basisschool (De Pinte)</td>
-        <td>127</td>
-    </tr><tr >
+        <td>156</td>
+    </tr><tr>
         <td>6</td>
-        <td>Jules Sijmons</td>
-        <td>SPRING-STOF (Leuven)</td>
-        <td>126</td>
-    </tr><tr >
-        <td>7</td>
-        <td>Otto-Jan Nijs</td>
-        <td>Gemeentelijke basisschool (De Pinte)</td>
-        <td>123</td>
-    </tr><tr >
-        <td>8</td>
-        <td>Mario Sanchez-Martinez</td>
-        <td>SPRING-STOF (Leuven)</td>
-        <td>120</td>
-    </tr><tr >
-        <td>9</td>
-        <td>Maenhout Lise</td>
-        <td>Sint-Franciscusinstituut (Melle)</td>
-        <td>118</td>
-    </tr><tr >
-        <td>10</td>
-        <td>Ilias D&#x27;Hooge</td>
-        <td>Gemeentelijke basisschool (De Pinte)</td>
-        <td>116</td>
-    </tr><tr >
-        <td>11</td>
-        <td>Maarten Logie Alaerts</td>
-        <td>Gemeentelijke basisschool (De Pinte)</td>
-        <td>111</td>
-    </tr><tr >
-        <td>12</td>
-        <td>Arvin Demunter</td>
-        <td>SPRING-STOF (Leuven)</td>
-        <td>108</td>
-    </tr><tr >
+        <td>Alexis Palmeri</td>
+        <td>GS Tilia (Melsbroek)</td>
+        <td>152</td>
+    </tr><tr>
         <td></td>
-        <td>Julie Wynendaele</td>
-        <td>Gemeentelijke basisschool (De Pinte)</td>
-        <td>108</td>
-    </tr><tr >
-        <td></td>
-        <td>Pippa Wevers</td>
+        <td>Eline Bertels</td>
         <td>SPRING-STOF (Leuven)</td>
-        <td>108</td>
-    </tr><tr >
-        <td>15</td>
-        <td>Dirk van den Brandt</td>
-        <td>VBS De Vlinder (Baarle-Hertog)</td>
-        <td>104</td>
+        <td>152</td>
+    </tr><tr>
+        <td></td>
+        <td>Faber Van de Vijver</td>
+        <td>SPRING-STOF (Leuven)</td>
+        <td>152</td>
+    </tr><tr>
+        <td></td>
+        <td>Impens Charlie</td>
+        <td>Gemeentelijke basisschool (De Pinte)</td>
+        <td>152</td>
+    </tr><tr>
+        <td></td>
+        <td>Jonas Deruyck</td>
+        <td>Vrije basisschool 't Nieuwland (Tielt)</td>
+        <td>152</td>
+    </tr><tr>
+        <td></td>
+        <td>Nina Guns</td>
+        <td>SPRING-STOF (Leuven)</td>
+        <td>152</td>
+    </tr><tr>
+        <td></td>
+        <td>Plasschaert, Céline</td>
+        <td>Leiepoort Deinze campus Sint-Vincentius</td>
+        <td>152</td>
+    </tr><tr>
+        <td>13</td>
+        <td>Lewis Proost</td>
+        <td>SPRING-STOF (Leuven)</td>
+        <td>148</td>
+    </tr><tr>
+        <td>14</td>
+        <td>Van der Paelt Noah</td>
+        <td>Gemeentelijke basisschool (De Pinte)</td>
+        <td>144</td>
+    </tr><tr>
+        <td></td>
+        <td>Zheyuan Massimo Cui</td>
+        <td>SPRING-STOF (Leuven)</td>
+        <td>144</td>
     </tr>
     </tbody>
 </table>
+
 
 ## Wooki (Secondary school 1st/2nd year)
 
+Congratulations to **Louise De Pauw** and **Louis Hommez**, who both achieved a perfect score of 200!
+
 <table class="table">
     <thead>
         <tr>
@@ -114,87 +119,90 @@ Below you will find the top 15 participants in each age category.
         </tr>
     </thead>
     <tbody>
-    <tr >
+    <tr>
         <td>1</td>
-        <td>Lou Lenaerts</td>
-        <td>IVG-School (Gent)</td>
-        <td>188</td>
-    </tr><tr >
-        <td>2</td>
-        <td>Van den Winckel Lucas</td>
-        <td>GO! atheneum Zottegem</td>
-        <td>182</td>
-    </tr><tr >
-        <td>3</td>
-        <td>Cornil Ferre</td>
+        <td>De Pauw Louise</td>
         <td>Sint-Lievenscollege (Gent)</td>
-        <td>180</td>
-    </tr><tr >
-        <td>4</td>
-        <td>Bisschop</td>
-        <td>Don Boscocollege (Gent)</td>
-        <td>176</td>
-    </tr><tr >
+        <td>200</td>
+    </tr><tr>
         <td></td>
-        <td>Gorleer Kato</td>
-        <td>Sint-Bavohumaniora Middenschool (Gent)</td>
-        <td>176</td>
-    </tr><tr >
-        <td>6</td>
-        <td>Van Cauter, Miel</td>
-        <td>Katholiek Secundair Onderwijs Ternat - Sint-Angela</td>
-        <td>172</td>
-    </tr><tr >
-        <td>7</td>
-        <td>De Wever Titus</td>
-        <td>Sint-Lievenscollege (Gent)</td>
-        <td>171</td>
-    </tr><tr >
-        <td>8</td>
-        <td>Ameloot, Ilias</td>
+        <td>Louis Hommez</td>
         <td>Lyceum Ieper</td>
-        <td>168</td>
-    </tr><tr >
-        <td>9</td>
-        <td>Arnav Hajarnavis</td>
+        <td>200</td>
+    </tr><tr>
+        <td>3</td>
+        <td>Ferre Paesschesoone</td>
+        <td>Lyceum Ieper</td>
+        <td>184</td>
+    </tr><tr>
+        <td></td>
+        <td>Jakob Himpens</td>
         <td>SPRING-STOF (Leuven)</td>
-        <td>164</td>
-    </tr><tr >
+        <td>184</td>
+    </tr><tr>
         <td></td>
-        <td>Jasmijn Willaert</td>
-        <td>De MET Leuven</td>
-        <td>164</td>
-    </tr><tr >
-        <td></td>
-        <td>Schepens Vincent</td>
-        <td>Sint-Lievenscollege (Gent)</td>
-        <td>164</td>
-    </tr><tr >
-        <td></td>
-        <td>Van Strijthem, Tuur</td>
+        <td>Verdickt, Tijs</td>
         <td>Katholiek Secundair Onderwijs Ternat - Sint-Angela</td>
-        <td>164</td>
-    </tr><tr >
-        <td>13</td>
-        <td>Akin Ege</td>
-        <td>Sint-Bavohumaniora Middenschool (Gent)</td>
-        <td>158</td>
-    </tr><tr >
+        <td>184</td>
+    </tr><tr>
+        <td>6</td>
+        <td>Annabelle VERHEYDEN</td>
+        <td>The British School of Brussels (Tervuren)</td>
+        <td>180</td>
+    </tr><tr>
         <td></td>
-        <td>De Decker Xander</td>
+        <td>Sophie VAN GOETHEM</td>
+        <td>The British School of Brussels (Tervuren)</td>
+        <td>180</td>
+    </tr><tr>
+        <td>8</td>
+        <td>Ampe Arno</td>
+        <td>Guldensporencollege 5 (Kortrijk)</td>
+        <td>179</td>
+    </tr><tr>
+        <td>9</td>
+        <td>Benedict JONES</td>
+        <td>The British School of Brussels (Tervuren)</td>
+        <td>176</td>
+    </tr><tr>
+        <td></td>
+        <td>Cobbaert Minne</td>
         <td>GO! atheneum Zottegem</td>
-        <td>158</td>
-    </tr><tr >
+        <td>176</td>
+    </tr><tr>
         <td></td>
-        <td>Lammens, Thijs</td>
-        <td>Katholiek Secundair Onderwijs Ternat - Sint-Angela</td>
-        <td>158</td>
+        <td>Milo MOELJADI</td>
+        <td>The British School of Brussels (Tervuren)</td>
+        <td>176</td>
+    </tr><tr>
+        <td>12</td>
+        <td>Anaïs Engelborgh</td>
+        <td>VHoV (Wilrijk)</td>
+        <td>172</td>
+    </tr><tr>
+        <td></td>
+        <td>De Beule Mats</td>
+        <td>Don Boscocollege (Gent)</td>
+        <td>172</td>
+    </tr><tr>
+        <td></td>
+        <td>Michiels Nout</td>
+        <td>GO! atheneum Zottegem</td>
+        <td>172</td>
+    </tr><tr>
+        <td></td>
+        <td>Vandenbroucke Mats</td>
+        <td>Sint-Lievenscollege (Gent)</td>
+        <td>172</td>
     </tr>
     </tbody>
 </table>
+
 
 ## Padawan (Secondary school 3rd/4th year)
 
+Congratulations to **Aloïs Van Vlaenderen**, who achieved a perfect score of 204!
+
 <table class="table">
     <thead>
         <tr>
@@ -205,122 +213,89 @@ Below you will find the top 15 participants in each age category.
         </tr>
     </thead>
     <tbody>
-    <tr >
+    <tr>
         <td>1</td>
-        <td>Carchon Tobias</td>
-        <td>Edugo Campus De Toren (Oostakker)</td>
-        <td>192</td>
-    </tr><tr >
+        <td>Van Vlaenderen, Aloïs</td>
+        <td>Sint-Jozef Sint-Pieter (Blankenberge)</td>
+        <td>204</td>
+    </tr><tr>
         <td>2</td>
-        <td>De Boever Lowie</td>
-        <td>Sint-Bavohumaniora Middenschool (Gent)</td>
-        <td>186</td>
-    </tr><tr >
+        <td>De Munter Louie</td>
+        <td>Stella-Matutinacollege (Lede)</td>
+        <td>188</td>
+    </tr><tr>
         <td>3</td>
-        <td>Thielemans Oskar</td>
-        <td>GO! atheneum Voskenslaan Gent</td>
-        <td>179</td>
-    </tr><tr >
-        <td>4</td>
-        <td>Pieter Debruyne</td>
-        <td>GO! atheneum Erasmus De Pinte</td>
-        <td>172</td>
-    </tr><tr >
+        <td>Coralie Bruynooghe</td>
+        <td>Campus Impuls (Oostakker)</td>
+        <td>184</td>
+    </tr><tr>
+        <td></td>
+        <td>Dobbelaere, Clément</td>
+        <td>Guldensporencollege 2 (Kortrijk)</td>
+        <td>184</td>
+    </tr><tr>
         <td>5</td>
-        <td>Wilson Vandendriessche</td>
-        <td>Sint-Jozefscollege (Aalst)</td>
-        <td>168</td>
-    </tr><tr >
-        <td>6</td>
-        <td>Geeraerts Tibo</td>
-        <td>Sint-Lievenscollege (Gent)</td>
-        <td>164</td>
-    </tr><tr >
+        <td>Geens Tibo</td>
+        <td>Site-A (Aarschot)</td>
+        <td>180</td>
+    </tr><tr>
         <td></td>
-        <td>Iris Van Keer</td>
-        <td>Sint-Jozefscollege (Aalst)</td>
-        <td>164</td>
-    </tr><tr >
+        <td>Lars Verhaevert</td>
+        <td>Sint-Fransiscusinstituut (Brakel)</td>
+        <td>180</td>
+    </tr><tr>
         <td></td>
-        <td>Kwanten, Elmo</td>
-        <td>GO! atheneum en leefschool De Tandem (Eeklo)</td>
-        <td>164</td>
-    </tr><tr >
-        <td></td>
-        <td>Warre Croonenberghs</td>
-        <td>Sint-Jozefscollege (Aalst)</td>
-        <td>164</td>
-    </tr><tr >
-        <td>10</td>
-        <td>Van de Wauw Simon</td>
-        <td>Sint-Lievenscollege (Gent)</td>
-        <td>160</td>
-    </tr><tr >
-        <td>11</td>
-        <td>Andreas Thonon</td>
-        <td>Sint-Ritacollege zesjarige school (Kontich)</td>
-        <td>155</td>
-    </tr><tr >
-        <td></td>
-        <td>Flor Van Buggenhout</td>
-        <td>Sint-Jozefscollege (Aalst)</td>
-        <td>155</td>
-    </tr><tr >
-        <td></td>
-        <td>Lander Van De Velde</td>
-        <td>College Hagelstein (Sint-Katelijne-Waver)</td>
-        <td>155</td>
-    </tr><tr >
-        <td>14</td>
-        <td>Bouckaert Kamil</td>
+        <td>Neirynck Syrah</td>
         <td>GO! atheneum Voskenslaan Gent</td>
-        <td>152</td>
-    </tr><tr >
-        <td></td>
-        <td>Delvaux Gouy Kenaï</td>
-        <td>Heilige Familie Ieper</td>
-        <td>152</td>
-    </tr><tr >
-        <td></td>
-        <td>De Mol Stan</td>
-        <td>Edugo Campus De Toren (Oostakker)</td>
-        <td>152</td>
-    </tr><tr >
-        <td></td>
-        <td>De Smet Lindert</td>
-        <td>Sint-Bavohumaniora Middenschool (Gent)</td>
-        <td>152</td>
-    </tr><tr >
-        <td></td>
-        <td>Jarne Cherretté</td>
-        <td>Sint-Jozefscollege (Aalst)</td>
-        <td>152</td>
-    </tr><tr >
-        <td></td>
-        <td>Lars Beckx</td>
+        <td>180</td>
+    </tr><tr>
+        <td>8</td>
+        <td>Corre van Sprundel</td>
         <td>Sint-Ritacollege zesjarige school (Kontich)</td>
-        <td>152</td>
-    </tr><tr >
+        <td>176</td>
+    </tr><tr>
         <td></td>
-        <td>Nalli Zeynepsu</td>
-        <td>Sint-Bavohumaniora Middenschool (Gent)</td>
-        <td>152</td>
-    </tr><tr >
+        <td>Hameed, Jan</td>
+        <td>Guldensporencollege 2 (Kortrijk)</td>
+        <td>176</td>
+    </tr><tr>
         <td></td>
-        <td>Simon Van der Voort</td>
-        <td>Sint-Pietersinstituut (Turnhout)</td>
-        <td>152</td>
-    </tr><tr >
+        <td>Julia Curtoud</td>
+        <td>Sint-Ritacollege zesjarige school (Kontich)</td>
+        <td>176</td>
+    </tr><tr>
         <td></td>
-        <td>Xander Vermeiren</td>
-        <td>Sint-Pietersinstituut (Turnhout)</td>
-        <td>152</td>
+        <td>Loeys, Xander</td>
+        <td>Sint-Jozef Sint-Pieter (Blankenberge)</td>
+        <td>176</td>
+    </tr><tr>
+        <td>12</td>
+        <td>Eeckhout Elias</td>
+        <td>Stella-Matutinacollege (Lede)</td>
+        <td>172</td>
+    </tr><tr>
+        <td></td>
+        <td>Raes, León</td>
+        <td>Sint-Jozef Sint-Pieter (Blankenberge)</td>
+        <td>172</td>
+    </tr><tr>
+        <td></td>
+        <td>Woodrow Iyamu, Osaruyi</td>
+        <td>Mariagaarde secundair (Malle)</td>
+        <td>172</td>
+    </tr><tr>
+        <td></td>
+        <td>Xhoga, Dionisis</td>
+        <td>Mariagaarde secundair (Malle)</td>
+        <td>172</td>
     </tr>
     </tbody>
 </table>
+
 
 ## Jedi (Secondary school 5th/6th year)
 
+
 <table class="table">
     <thead>
         <tr>
@@ -331,90 +306,89 @@ Below you will find the top 15 participants in each age category.
         </tr>
     </thead>
     <tbody>
-    <tr >
+    <tr>
         <td>1</td>
-        <td>Vandermeulen Fien</td>
-        <td>Edugo Campus De Toren (Oostakker)</td>
-        <td>171</td>
-    </tr><tr >
-        <td>2</td>
-        <td>Decroos Warre</td>
-        <td>Klein Seminarie (Roeselare)</td>
-        <td>168</td>
-    </tr><tr >
+        <td>Strosse, Nolan</td>
+        <td>Leiepoort Deinze campus Sint-Vincentius</td>
+        <td>188</td>
+    </tr><tr>
+        <td></td>
+        <td>Van Boecksel, Louis</td>
+        <td>Leiepoort Deinze campus Sint-Vincentius</td>
+        <td>188</td>
+    </tr><tr>
         <td>3</td>
-        <td>De Backer Thomas</td>
-        <td>Sint-Gertrudiscollege (Wetteren)</td>
-        <td>164</td>
-    </tr><tr >
+        <td>Rotthier, Alexander</td>
+        <td>Sint-Ritacollege zesjarige school (Kontich)</td>
+        <td>176</td>
+    </tr><tr>
         <td>4</td>
-        <td>Verduijn, Pim</td>
-        <td>GO! atheneum en leefschool De Tandem (Eeklo)</td>
-        <td>159</td>
-    </tr><tr >
+        <td>Allij, Matisse</td>
+        <td>Leiepoort Deinze campus Sint-Vincentius</td>
+        <td>171</td>
+    </tr><tr>
         <td>5</td>
-        <td>Kasper De Bosscher</td>
-        <td>IVG-School (Gent)</td>
-        <td>155</td>
-    </tr><tr >
+        <td>De Ceuster Tuur</td>
+        <td>Sint-Pietersinstituut (Turnhout)</td>
+        <td>164</td>
+    </tr><tr>
         <td>6</td>
-        <td>Joppe Wevers</td>
-        <td>SPRING-STOF (Leuven)</td>
-        <td>154</td>
-    </tr><tr >
-        <td>7</td>
-        <td>Pieter Mommaerts</td>
-        <td>College Hagelstein (Sint-Katelijne-Waver)</td>
-        <td>152</td>
-    </tr><tr >
+        <td>De Graeve, Juul</td>
+        <td>Leiepoort Deinze campus Sint-Vincentius</td>
+        <td>156</td>
+    </tr><tr>
         <td></td>
-        <td>Vanderstichele, Saar</td>
+        <td>Öksüz, Gabriella</td>
+        <td>Sint-Ritacollege zesjarige school (Kontich)</td>
+        <td>156</td>
+    </tr><tr>
+        <td>8</td>
+        <td>De Pauw Midas</td>
+        <td>Edugo Campus De Toren (Oostakker)</td>
+        <td>152</td>
+    </tr><tr>
+        <td></td>
+        <td>Spiesschaert, Finn</td>
         <td>Leiepoort Deinze campus Sint-Vincentius</td>
         <td>152</td>
-    </tr><tr >
-        <td>9</td>
-        <td>De Cuyper , Robbe</td>
-        <td>Leiepoort Deinze campus Sint-Vincentius</td>
-        <td>151</td>
-    </tr><tr >
+    </tr><tr>
         <td>10</td>
-        <td>Finn Van der Auwera</td>
-        <td>Sint-Ritacollege zesjarige school (Kontich)</td>
+        <td>Wieme, Roel</td>
+        <td>Leiepoort Deinze campus Sint-Vincentius</td>
         <td>148</td>
-    </tr><tr >
-        <td></td>
-        <td>Robbe Vanmechelen</td>
-        <td>Sint-Ritacollege zesjarige school (Kontich)</td>
-        <td>148</td>
-    </tr><tr >
-        <td>12</td>
-        <td>Van Maele, Sébastien</td>
-        <td>Sint-Jozef Sint-Pieter (Blankenberge)</td>
-        <td>147</td>
-    </tr><tr >
-        <td>13</td>
-        <td>Van Oostende Isis</td>
-        <td>Edugo Campus De Toren (Oostakker)</td>
-        <td>146</td>
-    </tr><tr >
-        <td>14</td>
-        <td>Len Vermeerschen</td>
-        <td>GO! atheneum Oudenaarde</td>
+    </tr><tr>
+        <td>11</td>
+        <td>De Smet Erlend</td>
+        <td>Sint-Lievenscollege Business (Gent)</td>
         <td>144</td>
-    </tr><tr >
+    </tr><tr>
         <td></td>
-        <td>Verbeken Xander</td>
-        <td>Edugo Campus De Toren (Oostakker)</td>
+        <td>Geenen, Mathias</td>
+        <td>Sint-Ritacollege zesjarige school (Kontich)</td>
+        <td>144</td>
+    </tr><tr>
+        <td></td>
+        <td>Gysel, Kamiel</td>
+        <td>Sint-Ritacollege zesjarige school (Kontich)</td>
+        <td>144</td>
+    </tr><tr>
+        <td></td>
+        <td>Smets Senn</td>
+        <td>Gemeentelijk Technisch Instituut (Beveren-Waas)</td>
+        <td>144</td>
+    </tr><tr>
+        <td></td>
+        <td>Tijs Van Nuffel</td>
+        <td>GO! atheneum Erasmus De Pinte</td>
         <td>144</td>
     </tr>
     </tbody>
 </table>
 
-
 ## Score distribution charts
 
-[Ewok](/images/results/2025-3.svg) |
-[Wookie](/images/results/2025-4.svg) |
-[Padawan](/images/results/2025-5.svg) |
-[Jedi](/images/results/2025-6.svg)
+[Ewok](/images/results/2026-3.svg) |
+[Wookie](/images/results/2026-4.svg) |
+[Padawan](/images/results/2026-5.svg) |
+[Jedi](/images/results/2026-6.svg)
 

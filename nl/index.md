@@ -9,10 +9,10 @@ actions:
   test_platform: Je kan een proefwedstrijdje anoniem uitproberen op de wedstrijd-server.
   test: Proefwedstrijd
 stats:
-  pre: 'In 2025 hadden we:'
-  schools: 52
-  pupils: 6441
-  tasks: 30
+  pre: 'In 2026 hadden we:'
+  schools: 58
+  pupils: 6815
+  tasks: 34
 ---
 
 De Bebras-wedstrijd heeft tot doel de deelnemers warm te maken voor **informaticawetenschappen** 
@@ -23,6 +23,6 @@ onderwijs, maar ook open voor het 5e en 6e leerjaar, gaat door in de scholen zel
 tijdens twee weken in de herfst. Het is een **internationale wedstrijd** die 
 ondertussen reeds wordt georganiseerd in meer dan 80 landen over de hele wereld.
 
-Resultaten voor de Bebras-wedstrijd van 2025 vind je op de [resultatenpagina](results/).
+Resultaten voor de Bebras-wedstrijd van 2026 vind je op de [resultatenpagina](results/).
 
  

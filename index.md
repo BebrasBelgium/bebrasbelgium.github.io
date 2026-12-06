@@ -9,10 +9,10 @@ actions:
   test_platform: You can test a challenge anonymously on the dedicated platform.
   test: Test the challenge
 stats:
-  pre: 'In 2025, we had:'
-  schools: 52
-  pupils: 6441
-  tasks: 30
+  pre: 'In 2026, we had:'
+  schools: 58
+  pupils: 6815
+  tasks: 34
 ---
 
 [ [Nederlandse versie](/nl/) ]
@@ -22,4 +22,4 @@ them to **computational thinking** and **problem-solving**. This challenge, targ
 takes place in schools during two weeks in fall. It is an **international challenge** already organised in more than 80
 countries from all over the world.
 
-Results for the Bebras challenge of 2025 can be found on the [results page](results/).
+Results for the Bebras challenge of 2026 can be found on the [results page](results/).
